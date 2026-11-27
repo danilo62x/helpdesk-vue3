@@ -1,0 +1,484 @@
+{
+  "brand": "Helpdesk",
+  "common": {
+    "search": "Search",
+    "noResults": "No results found",
+    "previous": "Previous",
+    "next": "Next",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "theme": "Theme",
+    "language": "Language",
+    "back": "Back",
+    "viewAll": "View all",
+    "showing": "Showing {from}–{to} of {total}"
+  },
+  "nav": {
+    "kb": "Knowledge base",
+    "openTicket": "Open ticket",
+    "track": "Track",
+    "contact": "Contact",
+    "about": "About",
+    "agentLogin": "Agent area",
+    "agentArea": "Agent dashboard",
+    "backToHelpCenter": "Back to help center"
+  },
+  "home": {
+    "heroBadge": "Help center",
+    "heroTitle": "How can we help you today?",
+    "heroSubtitle": "Search our knowledge base, open a ticket, or track an existing one.",
+    "openTicket": "Open ticket",
+    "trackTicket": "Track ticket",
+    "browseTitle": "Browse by category",
+    "browseSubtitle": "Find answers organized by topic.",
+    "popularTitle": "Popular articles",
+    "popularSubtitle": "The most-read articles by our customers.",
+    "ctaTitle": "Didn't find what you were looking for?",
+    "ctaSubtitle": "Our support team is ready to help. Open a ticket and we'll reply fast."
+  },
+  "kb": {
+    "title": "Knowledge base",
+    "subtitle": "Tutorials, guides, and answers to your questions.",
+    "searchPlaceholder": "Search articles, tutorials...",
+    "categories": "Categories",
+    "allCategories": "All categories",
+    "articleCount": "{count} article | {count} articles",
+    "resultsCount": "{count} article found | {count} articles found",
+    "noResultsTitle": "No articles found",
+    "noResultsDesc": "Try other terms or open a ticket.",
+    "notFoundTitle": "Article not found",
+    "notFoundDesc": "The article you are looking for doesn't exist or was removed.",
+    "backToKb": "Back to knowledge base",
+    "updatedOn": "Updated on {date}",
+    "wasHelpful": "Was this article helpful?",
+    "yes": "Yes, it helped",
+    "no": "It didn't help",
+    "voteThanks": "Thanks for your feedback!",
+    "helpfulStats": "{helpful} of {total} found it helpful",
+    "related": "Related articles",
+    "stillNeedHelp": "Still need help?"
+  },
+  "newTicket": {
+    "title": "Open a ticket",
+    "subtitle": "Describe your issue and our team will get back to you.",
+    "name": "Your name",
+    "email": "Your email",
+    "subjectLabel": "Subject",
+    "subjectPlaceholder": "Summarize your issue in a few words",
+    "category": "Category",
+    "selectCategory": "Select a category",
+    "priority": "Priority",
+    "description": "Description",
+    "descriptionPlaceholder": "Tell us in detail what's happening...",
+    "attach": "Attach a file (optional)",
+    "submit": "Submit ticket",
+    "created": "Ticket {ref} created!",
+    "successTitle": "Ticket created successfully!",
+    "successDesc": "We received your request and will respond shortly.",
+    "yourRef": "Ticket number:",
+    "track": "Track ticket",
+    "another": "Open another ticket",
+    "errors": {
+      "name": "Enter your name",
+      "email": "Invalid email",
+      "subject": "Enter a subject (min. 4 characters)",
+      "category": "Select a category",
+      "description": "Describe your issue (min. 10 characters)"
+    }
+  },
+  "track": {
+    "title": "Track ticket",
+    "subtitle": "Enter the ticket number and your email to see the status.",
+    "ref": "Ticket number",
+    "email": "Email",
+    "search": "Search",
+    "notFound": "No ticket found with that number. Check and try again.",
+    "openedOn": "Opened on {date}",
+    "conversation": "Conversation",
+    "replyPlaceholder": "Write a reply...",
+    "send": "Send reply",
+    "replySent": "Reply sent!"
+  },
+  "about": {
+    "title": "About our support",
+    "subtitle": "We're committed to delivering the best service, with fast responses and real solutions.",
+    "stats": {
+      "uptime": "Uptime",
+      "response": "Response time",
+      "csat": "Satisfaction",
+      "tickets": "Tickets resolved"
+    },
+    "valuesTitle": "Our values",
+    "values": {
+      "speed": { "title": "Speed", "desc": "We reply fast and resolve on first contact whenever possible." },
+      "trust": { "title": "Trust", "desc": "We handle your data securely and with full transparency." },
+      "empathy": { "title": "Empathy", "desc": "We listen carefully and care for each customer individually." },
+      "clarity": { "title": "Clarity", "desc": "Simple, clear communication without jargon." }
+    },
+    "ctaTitle": "Need help right now?"
+  },
+  "contact": {
+    "title": "Get in touch",
+    "subtitle": "Have questions? Our team replies within 24h.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send message",
+      "success": "Message sent! We'll get back to you soon.",
+      "errors": {
+        "name": "Enter your name",
+        "email": "Invalid email",
+        "subject": "Enter a subject",
+        "message": "Message too short"
+      }
+    },
+    "info": {
+      "email": "Email",
+      "phone": "Phone",
+      "chat": "Live chat",
+      "hours": "Hours",
+      "hoursValue": "Mon to Fri, 9am to 6pm"
+    }
+  },
+  "auth": {
+    "loginTitle": "Agent area",
+    "loginSubtitle": "Sign in to access the support queue.",
+    "registerTitle": "Create agent account",
+    "registerSubtitle": "Sign up to start handling tickets.",
+    "forgotTitle": "Reset password",
+    "forgotSubtitle": "We'll send a reset link to your email.",
+    "name": "Full name",
+    "email": "Email",
+    "password": "Password",
+    "remember": "Remember me",
+    "forgot": "Forgot password?",
+    "loginCta": "Sign in",
+    "registerCta": "Create account",
+    "forgotCta": "Send link",
+    "loggingIn": "Signing in...",
+    "registering": "Creating...",
+    "sending": "Sending...",
+    "loginSuccess": "Signed in successfully!",
+    "registerSuccess": "Account created! Welcome to Helpdesk.",
+    "forgotSuccess": "Link sent! Check your email.",
+    "loginError": "Invalid credentials. Try again.",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "backToLogin": "Back to login",
+    "demoTitle": "Demo account",
+    "demoHint": "Any email/password works.",
+    "agree": "I agree to the Terms and Privacy Policy",
+    "errors": {
+      "agree": "You must accept the terms"
+    }
+  },
+  "appNav": {
+    "main": "Support",
+    "manage": "Manage",
+    "system": "System",
+    "dashboard": "Dashboard",
+    "tickets": "Tickets",
+    "kb": "Knowledge base",
+    "agents": "Agents & Teams",
+    "settings": "Settings",
+    "logout": "Log out",
+    "searchPlaceholder": "Search tickets, customers...",
+    "collapse": "Collapse",
+    "notifications": "Notifications",
+    "proTitle": "Knowledge base",
+    "proDesc": "Keep your articles up to date",
+    "manageKb": "Manage KB"
+  },
+  "notifications": {
+    "newTicket": "New ticket: {name}",
+    "slaBreach": "SLA breached: {name}",
+    "reply": "New reply from {name}"
+  },
+  "statuses": {
+    "open": "Open",
+    "pending": "In progress",
+    "waiting": "Waiting on customer",
+    "resolved": "Resolved",
+    "closed": "Closed"
+  },
+  "priorities": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "urgent": "Urgent"
+  },
+  "channels": {
+    "email": "Email",
+    "chat": "Chat",
+    "portal": "Portal"
+  },
+  "categories": {
+    "account": "Account & access",
+    "billing": "Billing",
+    "technical": "Technical",
+    "bug": "Bug / error",
+    "feature": "Feature requests",
+    "integration": "Integrations",
+    "gettingStarted": "Getting started",
+    "security": "Security"
+  },
+  "teams": {
+    "n1": "Support L1",
+    "n2": "Support L2",
+    "billing": "Billing",
+    "success": "Customer Success"
+  },
+  "sla": {
+    "met": "SLA met",
+    "dueIn": "Due in {time}",
+    "breachedBy": "Breached {time} ago",
+    "minutes": "{count} min | {count} min",
+    "hours": "{count}h | {count}h",
+    "target": {
+      "response": "First response",
+      "resolution": "Resolution"
+    }
+  },
+  "macros": {
+    "greeting": {
+      "title": "Greeting",
+      "body": "Hi there! Thanks for reaching out to support. I'll look into your request and get back to you shortly."
+    },
+    "investigating": {
+      "title": "Investigating",
+      "body": "We're investigating the reported issue and will share an update soon. Thanks for your patience."
+    },
+    "moreInfo": {
+      "title": "Request more info",
+      "body": "To move forward, could you send us more details (screenshots, error messages, and the time it happened)?"
+    },
+    "resolved": {
+      "title": "Resolved",
+      "body": "We identified and fixed the issue. Could you confirm everything is working on your end?"
+    },
+    "closing": {
+      "title": "Closing",
+      "body": "Since we didn't hear back, we'll close this ticket. If you need anything, just reply and we'll reopen it. Thanks!"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back, {name}",
+    "kpis": {
+      "open": "Open tickets",
+      "resolvedToday": "Resolved today",
+      "sla": "SLA met",
+      "csat": "Satisfaction (CSAT)",
+      "unassigned": "{count} unassigned",
+      "breached": "{count} breached"
+    },
+    "period": { "week": "Week", "month": "Month" },
+    "created": "Created",
+    "resolved": "Resolved",
+    "volumeTitle": "Ticket volume",
+    "slaTitle": "SLA compliance",
+    "avgResponse": "Avg. response",
+    "avgResolution": "Avg. resolution",
+    "channelTitle": "By channel",
+    "categoryTitle": "By category",
+    "recentTickets": "Recent tickets",
+    "agentLoad": "Load per agent"
+  },
+  "tickets": {
+    "title": "Ticket queue",
+    "subtitle": "Manage, filter, and reply to your team's tickets.",
+    "new": "New ticket",
+    "unassigned": "Unassigned",
+    "searchPlaceholder": "Search by subject, #, customer...",
+    "summary": {
+      "open": "Open",
+      "breached": "SLA breached",
+      "unassigned": "Unassigned",
+      "resolvedToday": "Resolved today"
+    },
+    "columns": {
+      "subject": "Subject",
+      "status": "Status",
+      "priority": "Priority",
+      "channel": "Channel",
+      "agent": "Assignee",
+      "sla": "SLA",
+      "updated": "Updated"
+    },
+    "filters": {
+      "allStatuses": "All statuses",
+      "allPriorities": "All priorities",
+      "allTeams": "All queues",
+      "allAgents": "All agents",
+      "allChannels": "All channels",
+      "clear": "Clear filters"
+    },
+    "bulk": {
+      "selected": "{count} selected",
+      "resolve": "Mark as resolved",
+      "assignMe": "Assign to me",
+      "resolved": "{count} tickets resolved",
+      "assigned": "{count} tickets assigned"
+    },
+    "empty": {
+      "title": "No tickets found",
+      "desc": "Adjust the filters or wait for new tickets."
+    }
+  },
+  "ticketDetail": {
+    "notFound": "Ticket not found",
+    "notFoundDesc": "This ticket doesn't exist or was removed.",
+    "backToQueue": "Back to queue",
+    "conversation": "Conversation",
+    "internalNote": "Internal note",
+    "agentTag": "Agent",
+    "reply": "Reply",
+    "note": "Note",
+    "macros": "Canned responses",
+    "replyPlaceholder": "Write your reply to the customer...",
+    "notePlaceholder": "Write an internal note (visible to agents only)...",
+    "send": "Send reply",
+    "addNote": "Add note",
+    "attach": "Attach",
+    "resolve": "Resolve",
+    "markedResolved": "Ticket marked as resolved",
+    "replySent": "Reply sent to customer",
+    "noteAdded": "Internal note added",
+    "requester": "Requester",
+    "properties": "Properties",
+    "assignee": "Assignee",
+    "queue": "Queue",
+    "channel": "Channel",
+    "tags": "Tags",
+    "noTags": "No tags",
+    "addTag": "Add tag",
+    "dates": "Dates",
+    "created": "Created",
+    "updated": "Updated",
+    "resolutionDue": "Resolution due",
+    "statusChanged": "Status updated",
+    "priorityChanged": "Priority updated",
+    "assigned": "Assignee updated",
+    "queueChanged": "Queue updated"
+  },
+  "kbManage": {
+    "title": "Knowledge base",
+    "subtitle": "Create, edit, and publish help articles.",
+    "new": "New article",
+    "newTitle": "New article",
+    "editTitle": "Edit article",
+    "created": "Article created",
+    "updated": "Article updated",
+    "removed": "Article removed",
+    "published": "Published",
+    "draft": "Draft",
+    "togglePublish": "Publish/unpublish",
+    "updatedOn": "Updated on {date}",
+    "columns": {
+      "title": "Title",
+      "category": "Category",
+      "views": "Views",
+      "status": "Status"
+    },
+    "fields": {
+      "title": "Title",
+      "category": "Category",
+      "excerpt": "Excerpt",
+      "body": "Content",
+      "published": "Publish article"
+    },
+    "errors": {
+      "title": "Enter the title",
+      "category": "Select a category",
+      "excerpt": "Enter an excerpt",
+      "body": "Content too short"
+    }
+  },
+  "agents": {
+    "title": "Agents & Teams",
+    "subtitle": "Support team, queues, and workload.",
+    "invite": "Invite agent",
+    "online": "Online",
+    "offline": "Offline",
+    "membersCount": "{count} member | {count} members",
+    "columns": {
+      "name": "Agent",
+      "role": "Role",
+      "team": "Queue",
+      "load": "Open tickets",
+      "status": "Status"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your profile, SLA, queues, and notifications.",
+    "tabs": {
+      "profile": "Profile",
+      "sla": "SLA & Hours",
+      "queues": "Queues & Categories",
+      "notifications": "Notifications"
+    },
+    "profile": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "team": "Queue",
+      "changePhoto": "Change photo",
+      "save": "Save changes",
+      "saved": "Profile updated"
+    },
+    "sla": {
+      "desc": "Time targets per priority. Tickets past due are marked as breached.",
+      "priority": "Priority",
+      "firstResponse": "First response",
+      "resolution": "Resolution",
+      "hoursValue": "{count}h",
+      "businessHours": "Business hours",
+      "businessHoursValue": "Monday to Friday, 9am to 6pm (BRT)"
+    },
+    "queues": {
+      "teams": "Queues / teams",
+      "categories": "Categories"
+    },
+    "notifications": {
+      "newTicket": "New tickets",
+      "newTicketDesc": "Notify when a new ticket arrives in your queue.",
+      "assigned": "Assignments",
+      "assignedDesc": "Notify when a ticket is assigned to you.",
+      "slaBreach": "SLA breach",
+      "slaBreachDesc": "Alert when a ticket is about to breach SLA.",
+      "csat": "Ratings (CSAT)",
+      "csatDesc": "Notify when a customer rates a conversation.",
+      "saved": "Preferences saved"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "The page you're looking for doesn't exist or was moved.",
+    "home": "Back home",
+    "dashboard": "Go to dashboard"
+  },
+  "cookie": {
+    "title": "We use cookies",
+    "desc": "We use cookies to improve your experience and analyze traffic.",
+    "policy": "Privacy Policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "landing": {
+    "footer": {
+      "tagline": "Support and ticketing platform for teams that care about their customers.",
+      "rights": "All rights reserved.",
+      "privacy": "Privacy",
+      "docs": "Documentation",
+      "help": "Help"
+    }
+  }
+}

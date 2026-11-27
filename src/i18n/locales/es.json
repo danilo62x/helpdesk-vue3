@@ -1,0 +1,484 @@
+{
+  "brand": "Helpdesk",
+  "common": {
+    "search": "Buscar",
+    "noResults": "No se encontraron resultados",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "loading": "Cargando...",
+    "theme": "Tema",
+    "language": "Idioma",
+    "back": "Volver",
+    "viewAll": "Ver todo",
+    "showing": "Mostrando {from}–{to} de {total}"
+  },
+  "nav": {
+    "kb": "Base de conocimiento",
+    "openTicket": "Abrir ticket",
+    "track": "Seguir",
+    "contact": "Contacto",
+    "about": "Acerca de",
+    "agentLogin": "Área del agente",
+    "agentArea": "Panel del agente",
+    "backToHelpCenter": "Volver al centro de ayuda"
+  },
+  "home": {
+    "heroBadge": "Centro de ayuda",
+    "heroTitle": "¿Cómo podemos ayudarte hoy?",
+    "heroSubtitle": "Busca en nuestra base de conocimiento, abre un ticket o sigue uno existente.",
+    "openTicket": "Abrir ticket",
+    "trackTicket": "Seguir ticket",
+    "browseTitle": "Explorar por categoría",
+    "browseSubtitle": "Encuentra respuestas organizadas por tema.",
+    "popularTitle": "Artículos populares",
+    "popularSubtitle": "Los artículos más leídos por nuestros clientes.",
+    "ctaTitle": "¿No encontraste lo que buscabas?",
+    "ctaSubtitle": "Nuestro equipo de soporte está listo para ayudar. Abre un ticket y responderemos rápido."
+  },
+  "kb": {
+    "title": "Base de conocimiento",
+    "subtitle": "Tutoriales, guías y respuestas a tus dudas.",
+    "searchPlaceholder": "Busca artículos, tutoriales...",
+    "categories": "Categorías",
+    "allCategories": "Todas las categorías",
+    "articleCount": "{count} artículo | {count} artículos",
+    "resultsCount": "{count} artículo encontrado | {count} artículos encontrados",
+    "noResultsTitle": "No se encontraron artículos",
+    "noResultsDesc": "Prueba otros términos o abre un ticket.",
+    "notFoundTitle": "Artículo no encontrado",
+    "notFoundDesc": "El artículo que buscas no existe o fue eliminado.",
+    "backToKb": "Volver a la base de conocimiento",
+    "updatedOn": "Actualizado el {date}",
+    "wasHelpful": "¿Te resultó útil este artículo?",
+    "yes": "Sí, ayudó",
+    "no": "No ayudó",
+    "voteThanks": "¡Gracias por tu opinión!",
+    "helpfulStats": "{helpful} de {total} lo encontraron útil",
+    "related": "Artículos relacionados",
+    "stillNeedHelp": "¿Aún necesitas ayuda?"
+  },
+  "newTicket": {
+    "title": "Abrir un ticket",
+    "subtitle": "Describe tu problema y nuestro equipo te contactará.",
+    "name": "Tu nombre",
+    "email": "Tu correo",
+    "subjectLabel": "Asunto",
+    "subjectPlaceholder": "Resume tu problema en pocas palabras",
+    "category": "Categoría",
+    "selectCategory": "Selecciona una categoría",
+    "priority": "Prioridad",
+    "description": "Descripción",
+    "descriptionPlaceholder": "Cuéntanos con detalle qué está pasando...",
+    "attach": "Adjuntar archivo (opcional)",
+    "submit": "Enviar ticket",
+    "created": "¡Ticket {ref} creado!",
+    "successTitle": "¡Ticket creado con éxito!",
+    "successDesc": "Recibimos tu solicitud y responderemos pronto.",
+    "yourRef": "Número de ticket:",
+    "track": "Seguir ticket",
+    "another": "Abrir otro ticket",
+    "errors": {
+      "name": "Ingresa tu nombre",
+      "email": "Correo inválido",
+      "subject": "Ingresa un asunto (mín. 4 caracteres)",
+      "category": "Selecciona una categoría",
+      "description": "Describe tu problema (mín. 10 caracteres)"
+    }
+  },
+  "track": {
+    "title": "Seguir ticket",
+    "subtitle": "Ingresa el número de ticket y tu correo para ver el estado.",
+    "ref": "Número de ticket",
+    "email": "Correo",
+    "search": "Buscar",
+    "notFound": "No se encontró ningún ticket con ese número. Verifica e intenta de nuevo.",
+    "openedOn": "Abierto el {date}",
+    "conversation": "Conversación",
+    "replyPlaceholder": "Escribe una respuesta...",
+    "send": "Enviar respuesta",
+    "replySent": "¡Respuesta enviada!"
+  },
+  "about": {
+    "title": "Sobre nuestro soporte",
+    "subtitle": "Nos comprometemos a ofrecer el mejor servicio, con respuestas rápidas y soluciones reales.",
+    "stats": {
+      "uptime": "Disponibilidad",
+      "response": "Tiempo de respuesta",
+      "csat": "Satisfacción",
+      "tickets": "Tickets resueltos"
+    },
+    "valuesTitle": "Nuestros valores",
+    "values": {
+      "speed": { "title": "Agilidad", "desc": "Respondemos rápido y resolvemos en el primer contacto siempre que es posible." },
+      "trust": { "title": "Confianza", "desc": "Tratamos tus datos con seguridad y total transparencia." },
+      "empathy": { "title": "Empatía", "desc": "Escuchamos con atención y cuidamos de cada cliente." },
+      "clarity": { "title": "Claridad", "desc": "Comunicación simple y directa, sin tecnicismos." }
+    },
+    "ctaTitle": "¿Necesitas ayuda ahora?"
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "¿Tienes dudas? Nuestro equipo responde en menos de 24h.",
+    "form": {
+      "name": "Nombre",
+      "email": "Correo",
+      "subject": "Asunto",
+      "message": "Mensaje",
+      "send": "Enviar mensaje",
+      "success": "¡Mensaje enviado! Te responderemos pronto.",
+      "errors": {
+        "name": "Ingresa tu nombre",
+        "email": "Correo inválido",
+        "subject": "Ingresa un asunto",
+        "message": "Mensaje muy corto"
+      }
+    },
+    "info": {
+      "email": "Correo",
+      "phone": "Teléfono",
+      "chat": "Chat en vivo",
+      "hours": "Horario",
+      "hoursValue": "Lun a Vie, 9h a 18h"
+    }
+  },
+  "auth": {
+    "loginTitle": "Área del agente",
+    "loginSubtitle": "Inicia sesión para acceder a la cola de atención.",
+    "registerTitle": "Crear cuenta de agente",
+    "registerSubtitle": "Regístrate para empezar a atender.",
+    "forgotTitle": "Recuperar contraseña",
+    "forgotSubtitle": "Enviaremos un enlace de restablecimiento a tu correo.",
+    "name": "Nombre completo",
+    "email": "Correo",
+    "password": "Contraseña",
+    "remember": "Recordarme",
+    "forgot": "¿Olvidaste tu contraseña?",
+    "loginCta": "Iniciar sesión",
+    "registerCta": "Crear cuenta",
+    "forgotCta": "Enviar enlace",
+    "loggingIn": "Iniciando sesión...",
+    "registering": "Creando...",
+    "sending": "Enviando...",
+    "loginSuccess": "¡Sesión iniciada con éxito!",
+    "registerSuccess": "¡Cuenta creada! Bienvenido a Helpdesk.",
+    "forgotSuccess": "¡Enlace enviado! Revisa tu correo.",
+    "loginError": "Credenciales inválidas. Intenta de nuevo.",
+    "noAccount": "¿No tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "backToLogin": "Volver al inicio de sesión",
+    "demoTitle": "Cuenta demo",
+    "demoHint": "Cualquier correo/contraseña funciona.",
+    "agree": "Acepto los Términos y la Política de Privacidad",
+    "errors": {
+      "agree": "Debes aceptar los términos"
+    }
+  },
+  "appNav": {
+    "main": "Atención",
+    "manage": "Gestionar",
+    "system": "Sistema",
+    "dashboard": "Panel",
+    "tickets": "Tickets",
+    "kb": "Base de conocimiento",
+    "agents": "Agentes y Equipos",
+    "settings": "Configuración",
+    "logout": "Salir",
+    "searchPlaceholder": "Buscar tickets, clientes...",
+    "collapse": "Contraer",
+    "notifications": "Notificaciones",
+    "proTitle": "Base de conocimiento",
+    "proDesc": "Mantén tus artículos actualizados",
+    "manageKb": "Gestionar KB"
+  },
+  "notifications": {
+    "newTicket": "Nuevo ticket: {name}",
+    "slaBreach": "SLA incumplido: {name}",
+    "reply": "Nueva respuesta de {name}"
+  },
+  "statuses": {
+    "open": "Abierto",
+    "pending": "En progreso",
+    "waiting": "Esperando al cliente",
+    "resolved": "Resuelto",
+    "closed": "Cerrado"
+  },
+  "priorities": {
+    "low": "Baja",
+    "medium": "Media",
+    "high": "Alta",
+    "urgent": "Urgente"
+  },
+  "channels": {
+    "email": "Correo",
+    "chat": "Chat",
+    "portal": "Portal"
+  },
+  "categories": {
+    "account": "Cuenta y acceso",
+    "billing": "Facturación",
+    "technical": "Técnico",
+    "bug": "Error / bug",
+    "feature": "Sugerencias",
+    "integration": "Integraciones",
+    "gettingStarted": "Primeros pasos",
+    "security": "Seguridad"
+  },
+  "teams": {
+    "n1": "Soporte N1",
+    "n2": "Soporte N2",
+    "billing": "Facturación",
+    "success": "Customer Success"
+  },
+  "sla": {
+    "met": "SLA cumplido",
+    "dueIn": "Vence en {time}",
+    "breachedBy": "Incumplido hace {time}",
+    "minutes": "{count} min | {count} min",
+    "hours": "{count}h | {count}h",
+    "target": {
+      "response": "Primera respuesta",
+      "resolution": "Resolución"
+    }
+  },
+  "macros": {
+    "greeting": {
+      "title": "Saludo",
+      "body": "¡Hola! Gracias por contactar al soporte. Voy a revisar tu solicitud y te responderé en breve."
+    },
+    "investigating": {
+      "title": "Investigando",
+      "body": "Estamos investigando el problema reportado y pronto traeremos una actualización. Gracias por tu paciencia."
+    },
+    "moreInfo": {
+      "title": "Pedir más información",
+      "body": "Para avanzar con el análisis, ¿podrías enviarnos más detalles (capturas de pantalla, mensajes de error y la hora en que ocurrió)?"
+    },
+    "resolved": {
+      "title": "Resuelto",
+      "body": "Identificamos y corregimos el problema. ¿Podrías confirmar si todo funciona de tu lado?"
+    },
+    "closing": {
+      "title": "Cierre",
+      "body": "Como no tuvimos respuesta, vamos a cerrar este ticket. Si necesitas algo, solo responde este mensaje y lo reabriremos. ¡Gracias!"
+    }
+  },
+  "dashboard": {
+    "title": "Panel",
+    "welcome": "Bienvenido de nuevo, {name}",
+    "kpis": {
+      "open": "Tickets abiertos",
+      "resolvedToday": "Resueltos hoy",
+      "sla": "SLA cumplido",
+      "csat": "Satisfacción (CSAT)",
+      "unassigned": "{count} sin asignar",
+      "breached": "{count} incumplidos"
+    },
+    "period": { "week": "Semana", "month": "Mes" },
+    "created": "Creados",
+    "resolved": "Resueltos",
+    "volumeTitle": "Volumen de tickets",
+    "slaTitle": "Cumplimiento de SLA",
+    "avgResponse": "Respuesta media",
+    "avgResolution": "Resolución media",
+    "channelTitle": "Por canal",
+    "categoryTitle": "Por categoría",
+    "recentTickets": "Tickets recientes",
+    "agentLoad": "Carga por agente"
+  },
+  "tickets": {
+    "title": "Cola de tickets",
+    "subtitle": "Gestiona, filtra y responde los tickets de tu equipo.",
+    "new": "Nuevo ticket",
+    "unassigned": "Sin asignar",
+    "searchPlaceholder": "Buscar por asunto, n.º, cliente...",
+    "summary": {
+      "open": "Abiertos",
+      "breached": "SLA incumplido",
+      "unassigned": "Sin asignar",
+      "resolvedToday": "Resueltos hoy"
+    },
+    "columns": {
+      "subject": "Asunto",
+      "status": "Estado",
+      "priority": "Prioridad",
+      "channel": "Canal",
+      "agent": "Responsable",
+      "sla": "SLA",
+      "updated": "Actualizado"
+    },
+    "filters": {
+      "allStatuses": "Todos los estados",
+      "allPriorities": "Todas las prioridades",
+      "allTeams": "Todas las colas",
+      "allAgents": "Todos los agentes",
+      "allChannels": "Todos los canales",
+      "clear": "Limpiar filtros"
+    },
+    "bulk": {
+      "selected": "{count} seleccionados",
+      "resolve": "Marcar como resuelto",
+      "assignMe": "Asignarme",
+      "resolved": "{count} tickets resueltos",
+      "assigned": "{count} tickets asignados"
+    },
+    "empty": {
+      "title": "No se encontraron tickets",
+      "desc": "Ajusta los filtros o espera nuevos tickets."
+    }
+  },
+  "ticketDetail": {
+    "notFound": "Ticket no encontrado",
+    "notFoundDesc": "Este ticket no existe o fue eliminado.",
+    "backToQueue": "Volver a la cola",
+    "conversation": "Conversación",
+    "internalNote": "Nota interna",
+    "agentTag": "Agente",
+    "reply": "Responder",
+    "note": "Nota",
+    "macros": "Respuestas predefinidas",
+    "replyPlaceholder": "Escribe tu respuesta al cliente...",
+    "notePlaceholder": "Escribe una nota interna (visible solo para agentes)...",
+    "send": "Enviar respuesta",
+    "addNote": "Agregar nota",
+    "attach": "Adjuntar",
+    "resolve": "Resolver",
+    "markedResolved": "Ticket marcado como resuelto",
+    "replySent": "Respuesta enviada al cliente",
+    "noteAdded": "Nota interna agregada",
+    "requester": "Solicitante",
+    "properties": "Propiedades",
+    "assignee": "Responsable",
+    "queue": "Cola",
+    "channel": "Canal",
+    "tags": "Etiquetas",
+    "noTags": "Sin etiquetas",
+    "addTag": "Agregar etiqueta",
+    "dates": "Fechas",
+    "created": "Creado",
+    "updated": "Actualizado",
+    "resolutionDue": "Vencimiento de resolución",
+    "statusChanged": "Estado actualizado",
+    "priorityChanged": "Prioridad actualizada",
+    "assigned": "Responsable actualizado",
+    "queueChanged": "Cola actualizada"
+  },
+  "kbManage": {
+    "title": "Base de conocimiento",
+    "subtitle": "Crea, edita y publica artículos de ayuda.",
+    "new": "Nuevo artículo",
+    "newTitle": "Nuevo artículo",
+    "editTitle": "Editar artículo",
+    "created": "Artículo creado",
+    "updated": "Artículo actualizado",
+    "removed": "Artículo eliminado",
+    "published": "Publicado",
+    "draft": "Borrador",
+    "togglePublish": "Publicar/despublicar",
+    "updatedOn": "Actualizado el {date}",
+    "columns": {
+      "title": "Título",
+      "category": "Categoría",
+      "views": "Vistas",
+      "status": "Estado"
+    },
+    "fields": {
+      "title": "Título",
+      "category": "Categoría",
+      "excerpt": "Resumen",
+      "body": "Contenido",
+      "published": "Publicar artículo"
+    },
+    "errors": {
+      "title": "Ingresa el título",
+      "category": "Selecciona una categoría",
+      "excerpt": "Ingresa un resumen",
+      "body": "Contenido muy corto"
+    }
+  },
+  "agents": {
+    "title": "Agentes y Equipos",
+    "subtitle": "Equipo de soporte, colas y carga de trabajo.",
+    "invite": "Invitar agente",
+    "online": "En línea",
+    "offline": "Desconectado",
+    "membersCount": "{count} miembro | {count} miembros",
+    "columns": {
+      "name": "Agente",
+      "role": "Cargo",
+      "team": "Cola",
+      "load": "Tickets abiertos",
+      "status": "Estado"
+    }
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Gestiona tu perfil, SLA, colas y notificaciones.",
+    "tabs": {
+      "profile": "Perfil",
+      "sla": "SLA y Horario",
+      "queues": "Colas y Categorías",
+      "notifications": "Notificaciones"
+    },
+    "profile": {
+      "name": "Nombre",
+      "email": "Correo",
+      "role": "Cargo",
+      "team": "Cola",
+      "changePhoto": "Cambiar foto",
+      "save": "Guardar cambios",
+      "saved": "Perfil actualizado"
+    },
+    "sla": {
+      "desc": "Objetivos de tiempo por prioridad. Los tickets vencidos se marcan como incumplidos.",
+      "priority": "Prioridad",
+      "firstResponse": "Primera respuesta",
+      "resolution": "Resolución",
+      "hoursValue": "{count}h",
+      "businessHours": "Horario de atención",
+      "businessHoursValue": "Lunes a Viernes, de 9h a 18h (BRT)"
+    },
+    "queues": {
+      "teams": "Colas / equipos",
+      "categories": "Categorías"
+    },
+    "notifications": {
+      "newTicket": "Nuevos tickets",
+      "newTicketDesc": "Avisar cuando llegue un nuevo ticket a tu cola.",
+      "assigned": "Asignaciones",
+      "assignedDesc": "Avisar cuando se te asigne un ticket.",
+      "slaBreach": "Incumplimiento de SLA",
+      "slaBreachDesc": "Alertar cuando un ticket esté por incumplir el SLA.",
+      "csat": "Valoraciones (CSAT)",
+      "csatDesc": "Avisar cuando un cliente valore una atención.",
+      "saved": "Preferencias guardadas"
+    }
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "desc": "La página que buscas no existe o fue movida.",
+    "home": "Volver al inicio",
+    "dashboard": "Ir al panel"
+  },
+  "cookie": {
+    "title": "Usamos cookies",
+    "desc": "Usamos cookies para mejorar tu experiencia y analizar el tráfico.",
+    "policy": "Política de Privacidad",
+    "accept": "Aceptar",
+    "decline": "Rechazar"
+  },
+  "landing": {
+    "footer": {
+      "tagline": "Plataforma de soporte y tickets para equipos que se preocupan por sus clientes.",
+      "rights": "Todos los derechos reservados.",
+      "privacy": "Privacidad",
+      "docs": "Documentación",
+      "help": "Ayuda"
+    }
+  }
+}
